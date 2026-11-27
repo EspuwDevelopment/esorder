@@ -1,0 +1,46 @@
+# ESOrder - Yapılandırma Dosyası
+
+# Dil: 'tr' veya 'en'
+Language: tr
+
+# Prefix: Sadece boşluk bırakırsan görünmez.
+prefix: "ѕᴜɴᴜᴄᴜɪѕᴍɪ --> "
+
+orders:
+  max-orders-per-player: 10
+  min-price-per-item: 0.01
+  # 0.0 = vergi yok | 0.05 = %5
+  tax-rate: 0.0
+  max-enchantments-per-order: 5
+  expiry-days: 7
+
+gui-titles:
+  main: "ѕɪᴘᴀʀɪѕ ѕᴀʏꜰᴀѕɪ"
+  your-orders: "ѕɪᴘᴀʀɪѕʟᴇʀɪɴ"
+  new-order: "ʏᴇɴɪ ѕɪᴘᴀʀɪѕ"
+  item-selector: "ᴇѕʏᴀ ѕᴇᴄ"
+  deliver-items: "ᴇѕʏᴀ ᴛᴇѕʟɪᴍ ᴇᴛ"
+  confirm-delivery: "ѕɪᴘᴀʀɪѕɪ ᴏɴᴀʏʟᴀ"
+  edit-order: "ѕɪᴘᴀʀɪѕɪ ᴅᴜᴢᴇɴʟᴇ"
+  collection: "ᴋᴏʟᴇᴋѕɪʏᴏɴ"
+  enchantment-picker: "ʙᴜʏᴜ ѕᴇᴄɪᴄɪ"
+
+commands:
+  aliases:
+    - "orders"
+    - "siparis"
+
+storage:
+  # MEMORY | SQLITE | MYSQL
+  type: SQLITE
+
+  sqlite:
+    file: "esorder.db"
+
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "esorder"
+    username: "root"
+    password: ""
+    pool-size: 10

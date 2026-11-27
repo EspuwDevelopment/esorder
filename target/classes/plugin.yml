@@ -1,0 +1,24 @@
+name: ESOrder
+version: '1.0.0'
+main: dev.esorder.ESOrderPlugin
+api-version: '1.21'
+description: discord.gg/Ev9UmY7MaD
+authors: [ "Espuw Development" ]
+
+depend:
+  - Vault
+
+commands:
+  order:
+    usage: /<command>
+    aliases: [ orders, siparis ]
+    permission: esorder.use
+  esorderadmin:
+    usage: /<command> <reload|removeorder <player> <id>>
+    permission: esorder.admin
+
+permissions:
+  esorder.use:
+    default: true
+  esorder.admin:
+    default: op
